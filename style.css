@@ -1,0 +1,460 @@
+/* ==== Gaya Umum ===*/
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(270deg, #0579e6, #b90c85);
+  color: #060d16;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+
+/* === Header === */
+header {
+  margin-top: 30px;
+}
+
+#logo {
+  width: 220px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+  animation: floaty 4s ease-in-out infinite, glow 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 5px #3b87ad);
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes glow {
+  0%, 100% { filter: drop-shadow(0 0 5px #297aa3); }
+  50% { filter: drop-shadow(0 0 15px #09f1de); }
+}
+
+
+h1 {
+  color: #101522;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #afbda8;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* === Navigasi ===*/
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+.navbar a {
+  text-decoration: none;
+  color: #0946e0;
+  background: #0df2fa;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  background: #e00f89;
+}
+
+.navbar a.active {
+  background: #2563eb;
+  color: rgb(230, 46, 46);
+}
+
+nav a {
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background-color: #0455f5;
+  color: rgb(22, 6, 17);
+}
+
+
+
+/* === Box (Konten utama) ===*/
+main {
+  max-width: 800px;
+  margin: auto;
+  padding: 10px;
+}
+
+.box {
+  background: rgb(9, 224, 224);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(231, 7, 7, 0.05);
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.section-title {
+  border-left: 4px solid #0955f8;
+  padding-left: 10px;
+  margin-bottom: 10px;
+  color: #040b1f;
+}
+
+/* === Avatar === */
+.avatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 15px auto;
+  border: 3px solid #dbeafe;
+}
+
+/* === Footer == */
+footer {
+  background: #e0edff;
+  color: #1a55f7;
+  padding: 10px;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+/* === TABEL JADWAL */
+.jadwal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.jadwal-table th {
+  background-color: #1048f0; /* biru tua */
+  color: white;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.jadwal-table td {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 8px;
+}
+
+.jadwal-table tr:nth-child(even) td {
+  background-color: #f1f5f9;
+}
+
+.jadwal-table th[colspan="2"] {
+  background-color: #1e3a8a;
+  color: #fff;
+}
+
+/* Responsif di HP */
+@media (max-width: 600px) {
+  .jadwal-table {
+    font-size: 13px;
+  }
+  .jadwal-table th, .jadwal-table td {
+    padding: 6px;
+  }
+}
+
+/* ====== GALERI ====== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.gallery-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.gallery-card p {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ====== VIDEO EMBED ====== */
+.video-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.video-container iframe {
+  width: 100%;
+  max-width: 700px;
+  height: 400px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 600px) {
+  .video-container iframe {
+    height: 220px;
+  }
+}
+
+
+
+
+/* ====== VIDEO EMBED ====== */
+.video-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.video-container iframe {
+  width: 100%;
+  max-width: 700px;
+  height: 400px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 600px) {
+  .video-container iframe {
+    height: 220px;
+  }
+}
+
+/* ====== FORM FEEDBACK ====== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+label {
+  font-weight: 600;
+  color: #1f2937;
+  margin-top: 8px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #f9fafb;
+  transition: border-color 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #2563eb;
+  outline: none;
+  background-color: #fff;
+}
+
+.radio-group, .checkbox-group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-secondary {
+  background-color: #6b7280;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #1e40af;
+}
+
+.btn-secondary:hover {
+  background-color: #4b5563;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: linear-gradient(to right, #254797, #002b80);
+  color: white;
+  border-radius: 0 0 20px 20px;
+}
+
+/* === Style dasar (HP) === */
+body {
+  font-size: 16px;
+}
+
+/* === Tablet === */
+@media (min-width: 600px) and (max-width: 1023px) {
+  body {
+    font-size: 18px;
+  }
+}
+
+/* === Desktop === */
+@media (min-width: 1024px) {
+  body {
+    font-size: 20px;
+  }
+}
+
+/* ===== Style Mobile (default) ===== */
+body { font-family: sans-serif; margin: 0; }
+
+/* Navigasi */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;         /* Supaya menu bisa turun ke baris berikut */
+  justify-content: center;
+}
+.navbar a {
+  flex: 1 1 45%;           /* 2 item per baris di HP */
+  margin: 5px;
+  text-align: center;
+  background: teal;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* Galeri */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.gallery img {
+  width: 100%;             /* Satu kolom penuh di HP */
+  border-radius: 10px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;  /* 1 kolom di HP */
+  gap: 10px;
+}
+
+/* ===== Tablet ===== */
+@media (min-width: 600px) and (max-width: 1023px) {
+
+  /* Navigasi tablet: lebih rapat dan sejajar */
+  .navbar a {
+    flex: 1 1 auto;
+    padding: 12px 20px;
+  }
+
+  /* Galeri jadi 2 kolom */
+  .gallery img {
+    width: calc(50% - 10px);
+  }
+
+  /* Form jadi 2 kolom */
+  form {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  form input, form select {
+    flex: 1 1 45%;
+  }
+  form textarea {
+    flex-basis: 100%;
+  }
+}
+
+/* ===== Desktop ===== */
+@media (min-width: 1024px) {
+
+  /* Navigasi lebih lebar dan hover jelas */
+  .navbar a {
+    flex: 0 0 auto;
+    padding: 15px 25px;
+  }
+  .navbar a:hover {
+    background: #004d4d;
+  }
+
+  /* Galeri 3–4 kolom */
+  .gallery img {
+    width: calc(25% - 10px);
+  }
+
+  /* Biodata jadi 2 kolom */
+  .biodata {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    align-items: center;
+  }
+  .biodata img { width: 200px; }
+
+  /* Form tetap 2 kolom */
+  form {
+    flex-wrap: wrap;
+  }
+}
+
+
